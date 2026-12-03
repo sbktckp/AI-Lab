@@ -1,0 +1,14 @@
+# Keep line endings LF everywhere, whatever machine the repo is cloned on.
+# The run script fails in a Linux container if it is checked out with CRLF
+# endings, and LF keeps diffs of the notebooks clean between Windows and a
+# Codespace.
+* text=auto eol=lf
+
+*.py     text eol=lf
+*.ipynb  text eol=lf
+*.md     text eol=lf
+*.txt    text eol=lf
+*.json   text eol=lf
+run      text eol=lf
+
+*.png    binary

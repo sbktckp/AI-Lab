@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+#
+# Run any program by its number, from anywhere in the repo.
+#
+#   ./run                  list everything
+#   ./run 0.i              the full version of valid neighbours
+#   ./run compact/0.i      the short lab record version of the same thing
+#   ./run 0.d 1 2 4 6      extra words are passed to the program
+#   ./run "lab 0/0.e"      name the folder too, if a number is ever shared
+#
+# Anything before the last slash narrows the folder, one word per slash, and
+# matching is case insensitive on any part of the path. Without a compact
+# segment only full versions are considered. The script changes into the
+# program's own folder first, because the programs write their images to
+# output/ by relative path.
+#
+# If the executable bit did not survive the clone, call it as: bash run 0.i
+
+set -euo pipefail
+cd "$(dirname "$0")"
+
+# python3 on Linux and macOS. On Windows python3 can be a Store shortcut that
+# prints an error instead of running, so it is tested before it is trusted.
+PY=""
+for candidate in python3 python py; do
+	if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -c '' >/dev/null 2>&1; then
+		PY=$candidate
+		break
+	fi
+done
+if [ -z "$PY" ]; then
+	printf 'No working Python found. Install Python 3 and try again.\n' >&2
+	exit 1
+fi
+
+if [ "$#" -eq 0 ]; then
+	printf 'Full versions:\n\n'
+	find . -mindepth 2 -maxdepth 2 -name '*.py' | sort | while IFS= read -r p; do
+		printf '  %-30s %s\n' "$(basename "$p" .py)" "$(dirname "${p#./}")"
+	done
+	printf '\nCompact versions, same numbers with compact/ in front:\n\n'
+	find . -mindepth 3 -maxdepth 3 -path '*/compact/*' -name '*.py' | sort | while IFS= read -r p; do
+		printf '  compact/%-22s %s\n' "$(basename "$p" .py)" "$(dirname "${p#./}")"
+	done
+	printf '\nFor example:  ./run 0.i    or    ./run compact/0.i\n'
+	exit 0
+fi
+
+query="$1"
+shift
+
+number=${query##*/}
+if [ "$query" != "$number" ]; then
+	hint=${query%/*}
+else
+	hint=""
+fi
+
+matches=$(find . -mindepth 2 -maxdepth 3 -iname "${number}_*.py" | sort)
+
+want_compact=0
+if [ -n "$hint" ]; then
+	old_ifs=$IFS
+	IFS='/'
+	for part in $hint; do
+		if [ "$(printf '%s' "$part" | tr 'A-Z' 'a-z')" = "compact" ]; then
+			want_compact=1
+		fi
+		matches=$(printf '%s\n' "$matches" | grep -iF -- "$part" || true)
+	done
+	IFS=$old_ifs
+fi
+
+if [ "$want_compact" -eq 0 ]; then
+	matches=$(printf '%s\n' "$matches" | grep -v '/compact/' || true)
+fi
+
+count=$(printf '%s\n' "$matches" | grep -c . || true)
+
+if [ "$count" -eq 0 ]; then
+	printf 'Nothing matches %s. Run ./run with no arguments to see the list.\n' "$query" >&2
+	exit 1
+fi
+
+if [ "$count" -gt 1 ]; then
+	printf 'The number %s exists in more than one place:\n\n' "$number" >&2
+	printf '%s\n' "$matches" | while IFS= read -r p; do printf '  %s\n' "$(dirname "${p#./}")" >&2; done
+	printf '\nName the folder as well, for example:  ./run "lab 1/%s"\n' "$number" >&2
+	exit 1
+fi
+
+folder=$(dirname "$matches")
+program=$(basename "$matches")
+cd "$folder"
+exec "$PY" "$program" "$@"

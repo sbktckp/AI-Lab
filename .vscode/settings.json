@@ -1,0 +1,10 @@
+{
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  },
+  "python.terminal.executeInFileDir": true,
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "terminal.integrated.defaultProfile.linux": "bash"
+}
