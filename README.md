@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/sbktckp/AI-Lab?style=flat-square" alt="last commit" />
   <img src="https://img.shields.io/badge/language-Python%203.12-blue?style=flat-square" alt="Python 3.12" />
-  <img src="https://img.shields.io/badge/programs-15-brightgreen?style=flat-square" alt="programs" />
+  <img src="https://img.shields.io/badge/programs-16-brightgreen?style=flat-square" alt="programs" />
 </p>
 
 ---

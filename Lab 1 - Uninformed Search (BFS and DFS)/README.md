@@ -8,6 +8,7 @@ Find a route through a grid maze from a start cell to a goal cell. BFS finds the
 | 1.2 | A valid path with DFS | `1.2_dfs_maze.py` | optional, `r1 c1 r2 c2` after the command |
 | 1.3 | Compare BFS and DFS | `1.3_compare_bfs_dfs.py` | none, saves `output/1.3_comparison.png` |
 | 1.4 | The three practice cases of Step 11 | `1.4_practice_cases.py` | none |
+| 1.5 | Animated view of both searches | `1.5_visualize_search.py` | optional, `r1 c1 r2 c2` after the command |
 
 1.1 to 1.3 are the three tasks in the lab manual. 1.4 is the "practise independently" step of the solution sheet.
 
@@ -61,6 +62,16 @@ cd /workspaces/AI-Lab
 cd /workspaces/AI-Lab
 ./run 1.4
 ```
+
+### 1.5 Watch the searches
+
+```bash
+cd /workspaces/AI-Lab
+./run 1.5              # the sheet's case
+./run 1.5 0 0 4 4      # your own start and goal
+```
+
+It saves `output/1.5_search.gif`, an animation of both searches exploring one cell at a time, and `output/1.5_search.png`, the last frame. Open either from the Explorer. The number in a cell is the turn on which it was explored. This one is an extra, not a task on the sheet, so it has no compact version.
 
 ### The compact versions
 
