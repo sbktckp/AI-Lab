@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/sbktckp/AI-Lab?style=flat-square" alt="last commit" />
   <img src="https://img.shields.io/badge/language-Python%203.12-blue?style=flat-square" alt="Python 3.12" />
-  <img src="https://img.shields.io/badge/programs-11-brightgreen?style=flat-square" alt="programs" />
+  <img src="https://img.shields.io/badge/programs-15-brightgreen?style=flat-square" alt="programs" />
 </p>
 
 ---
@@ -49,8 +49,9 @@ The rule of thumb: learn from the full one, write the compact one, and be ready 
 | Lab | Topic | What it teaches |
 |-----|-------|-----------------|
 | [0](Lab%200%20-%20Prerequisites%20and%20Python%20Setup) | Prerequisites and Python Setup | why DFS needs a stack and BFS a queue, mazes as 2D lists, valid moves, adjacency lists |
+| [1](Lab%201%20-%20Uninformed%20Search%20%28BFS%20and%20DFS%29) | Uninformed Search | BFS for the shortest route through a maze, DFS for any route, and what each costs |
 
-The rest arrive as the semester goes, following the lab manual: uninformed search, bidirectional BFS, UCS, best first and A*, the 8-puzzle, robot path planning, hill climbing, genetic algorithms, then minimax and alpha-beta.
+The rest arrive as the semester goes, following the lab manual: bidirectional BFS, UCS, best first and A*, the 8-puzzle, robot path planning, hill climbing, genetic algorithms, then minimax and alpha-beta.
 
 ## WHAT IS IN A LAB FOLDER
 
@@ -70,7 +71,7 @@ Lab 0 - Prerequisites and Python Setup/
 
 Program files are named by the label the lab sheet uses, then a short name, so `0.i_valid_neighbours.py` is question (i) of Lab 0. Nothing is renamed to be tidy, because matching the sheet matters more.
 
-The notebook follows the name the sheet asked for. Lab 0 asked for `RollNo_Group X.ipynb`; the manual's general rule for the later labs is `RollNo_AssignmentNo.ipynb`.
+The notebook follows the name the sheet asked for. Lab 0 asked for `RollNo_Group X.ipynb`; the manual's general rule for the later labs is `RollNo_AssignmentNo.ipynb`, so Lab 1 is `24052326_1.ipynb`.
 
 ## HOW THE RUN BUTTON IS SET UP
 
