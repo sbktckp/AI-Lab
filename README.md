@@ -9,7 +9,7 @@
 
 ---
 
-**See it move:** [smit.website/ai-lab](https://smit.website/ai-lab) shows every program, and for Lab 1 lets you draw a maze and watch BFS and DFS snakes search it.
+**See it move:** [smit.website/ai-lab](https://smit.website/ai-lab) shows every program, and for Lab 1 lets you draw a maze and watch BFS and DFS pass a football around the defenders to find the goal.
 
 ## START HERE
 
