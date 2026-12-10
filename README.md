@@ -9,7 +9,25 @@
 
 ---
 
-**See it move:** [smit.website/ai-lab](https://smit.website/ai-lab) shows every program, and for Lab 1 lets you draw a maze and watch BFS and DFS pass a football around the defenders to find the goal.
+<h2 align="center">Live at <a href="https://smit.website/ai-lab">smit.website/ai-lab</a></h2>
+
+<p align="center">
+  <a href="https://smit.website/ai-lab/lab-1"><img src="https://smit.website/images/og/lab-1.png" alt="BFS and DFS on a football pitch, live at smit.website/ai-lab" width="720" /></a>
+</p>
+
+<p align="center">
+  <a href="https://smit.website/ai-lab/lab-1"><b>Play against BFS</b></a> &nbsp;·&nbsp;
+  <a href="https://smit.website/ai-lab/lab-1">Watch BFS and DFS search</a> &nbsp;·&nbsp;
+  <a href="https://smit.website/ai-lab/lab-0">Lab 0 programs</a>
+</p>
+
+Everything in this repo is also on the website, in English, Hindi, Gujarati and Marathi. Nothing to install, and it works on a phone:
+
+- every program, full and compact, with a copy button
+- BFS and DFS passing a football around defenders, one step at a time, with the queue and stack on show
+- a match where you try to score in as few moves as BFS, with levels and a new pitch every day
+
+---
 
 ## START HERE
 
@@ -48,10 +66,10 @@ The rule of thumb: learn from the full one, write the compact one, and be ready 
 
 ## THE LABS
 
-| Lab | Topic | What it teaches |
-|-----|-------|-----------------|
-| [0](Lab%200%20-%20Prerequisites%20and%20Python%20Setup) | Prerequisites and Python Setup | why DFS needs a stack and BFS a queue, mazes as 2D lists, valid moves, adjacency lists |
-| [1](Lab%201%20-%20Uninformed%20Search%20%28BFS%20and%20DFS%29) | Uninformed Search | BFS for the shortest route through a maze, DFS for any route, and what each costs |
+| Lab | Topic | What it teaches | Live |
+|-----|-------|-----------------|------|
+| [0](Lab%200%20-%20Prerequisites%20and%20Python%20Setup) | Prerequisites and Python Setup | why DFS needs a stack and BFS a queue, mazes as 2D lists, valid moves, adjacency lists | [open](https://smit.website/ai-lab/lab-0) |
+| [1](Lab%201%20-%20Uninformed%20Search%20%28BFS%20and%20DFS%29) | Uninformed Search | BFS for the shortest route through a maze, DFS for any route, and what each costs | [play](https://smit.website/ai-lab/lab-1) |
 
 The rest arrive as the semester goes, following the lab manual: bidirectional BFS, UCS, best first and A*, the 8-puzzle, robot path planning, hill climbing, genetic algorithms, then minimax and alpha-beta.
 

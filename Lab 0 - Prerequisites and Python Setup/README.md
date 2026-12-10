@@ -1,5 +1,7 @@
 # Lab 0: Prerequisites and Python Setup
 
+**Live:** [smit.website/ai-lab/lab-0](https://smit.website/ai-lab/lab-0)
+
 Assignment 0 of the AI Lab, the warm up before the search labs. Every question here is a piece that Lab 1 onwards builds on: the stack behind DFS, the queue behind BFS, a maze stored as a grid, the moves allowed from a cell, and a graph stored as an adjacency list.
 
 | No. | Program | File | Input |

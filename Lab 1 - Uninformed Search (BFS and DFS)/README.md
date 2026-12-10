@@ -1,5 +1,7 @@
 # Lab 1: Uninformed Search (BFS and DFS)
 
+**Live:** [smit.website/ai-lab/lab-1](https://smit.website/ai-lab/lab-1)
+
 Find a route through a grid maze from a start cell to a goal cell. BFS finds the shortest route, DFS finds one valid route, and the two are compared by how many cells each explores.
 
 | No. | Program | File | Input |
