@@ -14,6 +14,8 @@ Find a route through a grid maze from a start cell to a goal cell. BFS finds the
 
 The notebook, [`24052326_1.ipynb`](24052326_1.ipynb), follows the sheet's blocks A to E, then draws both paths and works the practice cases. It is the file that gets submitted.
 
+**Interactive version:** [smit.website/ai-lab/lab-1](https://smit.website/ai-lab/lab-1). Draw walls, drag the start and goal, and watch both searches.
+
 ## The maze
 
 ```

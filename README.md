@@ -9,6 +9,8 @@
 
 ---
 
+**See it move:** [smit.website/ai-lab](https://smit.website/ai-lab) shows every program, and for Lab 1 lets you draw a maze and watch BFS and DFS snakes search it.
+
 ## START HERE
 
 Open the repo in a GitHub Codespace: green **Code** button, then **Codespaces**, then **Create codespace on main**. The container installs Python 3.12, NumPy, Matplotlib, NetworkX and the Jupyter kernel before it hands you a terminal, and adds the Python and Jupyter extensions to the editor.
