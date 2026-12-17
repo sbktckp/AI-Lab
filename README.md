@@ -70,7 +70,7 @@ The rule of thumb: learn from the full one, write the compact one, and be ready 
 |-----|-------|-----------------|------|
 | [0](Lab%200%20-%20Prerequisites%20and%20Python%20Setup) | Prerequisites and Python Setup | why DFS needs a stack and BFS a queue, mazes as 2D lists, valid moves, adjacency lists | [open](https://smit.website/ai-lab/lab-0) |
 | [1](Lab%201%20-%20Uninformed%20Search%20%28BFS%20and%20DFS%29) | Uninformed Search | BFS for the shortest route through a maze, DFS for any route, and what each costs | [play](https://smit.website/ai-lab/lab-1) |
-| [2](Lab%202%20-%20Route%20Finder%20%28Bidirectional%20BFS%29) | Route Finder | Bi-directional BFS on a city map, and how many intersections it saves against BFS and DFS | on the way |
+| [2](Lab%202%20-%20Route%20Finder%20%28Bidirectional%20BFS%29) | Route Finder | Bi-directional BFS on a city map, and how many intersections it saves against BFS and DFS | [try it](https://smit.website/ai-lab/lab-2) |
 
 The rest arrive as the semester goes, following the lab manual: UCS, best first and A*, the 8-puzzle, robot path planning, hill climbing, genetic algorithms, then minimax and alpha-beta.
 

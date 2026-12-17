@@ -1,5 +1,7 @@
 # Lab 2: Route Finder using Bi-directional BFS
 
+**Live:** [smit.website/ai-lab/lab-2](https://smit.website/ai-lab/lab-2)
+
 Find the shortest route between two places on a city map stored as a graph. Bi-directional BFS searches from both ends at once, and is compared with standard BFS and DFS by how many intersections each explores.
 
 | No. | Program | File | Input |
@@ -13,6 +15,8 @@ Find the shortest route between two places on a city map stored as a graph. Bi-d
 2.1 to 2.3 are the first two tasks in the lab manual, 2.4 is the comparison, and 2.5 is the NetworkX visualisation the third task asks for.
 
 The notebook, [`24052326_2.ipynb`](24052326_2.ipynb), builds the map, runs the three searches, draws them with NetworkX, compares five trips and all 380, and works the edge cases. It is the file that gets submitted.
+
+**Interactive version:** [smit.website/ai-lab/lab-2](https://smit.website/ai-lab/lab-2). Pick any source and destination and watch all three searches on the same map.
 
 ## The map
 
