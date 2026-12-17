@@ -16,7 +16,7 @@ Find the shortest route between two places on a city map stored as a graph. Bi-d
 
 The notebook, [`24052326_2.ipynb`](24052326_2.ipynb), builds the map, runs the three searches, draws them with NetworkX, compares five trips and all 380, and works the edge cases. It is the file that gets submitted.
 
-**Interactive version:** [smit.website/ai-lab/lab-2](https://smit.website/ai-lab/lab-2). Pick any source and destination and watch all three searches on the same map.
+**Interactive version:** [smit.website/ai-lab/lab-2](https://smit.website/ai-lab/lab-2). Pick any source and destination and watch all three searches on the same map, then play the delivery game: ride a parcel to the flag in as few roads as BFS, alone or with two couriers meeting in the middle.
 
 ## The map
 
